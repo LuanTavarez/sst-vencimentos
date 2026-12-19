@@ -3,6 +3,10 @@
 Sistema corporativo em **arquivo único (`index.html`)**, sem instalação, sem servidor.
 Basta abrir o arquivo em qualquer navegador.
 
+## Demonstração online
+
+Painel v2.1: https://claude.ai/artifact/NkwX39d33FGumL1h2hxwhe
+
 ## Como usar
 
 1. Abra `index.html` no navegador (duplo clique funciona).
